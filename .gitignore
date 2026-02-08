@@ -1,0 +1,16 @@
+# Virtual environments
+.venv/
+venv/
+*venv/*
+
+# Python caches
+__pycache__/
+.pytest_cache/
+
+# Logs
+logs/
+
+# Env files (sensitive)
+.env
+
+me.README.md

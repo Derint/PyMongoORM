@@ -1,0 +1,51 @@
+[project]
+authors = [
+  {name = "Cleo", email = "rebellocleophas31@gmail.com"},
+  {name = "ChatGPT", email = "noreply@openai.com"},
+]
+description = "A lightweight async Python ORM for MongoDB, with query chaining, aggregation support, and pre/post hooks."
+keywords = ["mongodb", "orm", "async", "python", "pymongo"]
+license = {text = "MIT"}
+name = "PyMongoORM"
+readme = "README.md"
+requires-python = ">=3.11"
+version = "0.1.0"
+
+[tool.taskipy.tasks]
+# -----------------------
+# Installation
+install = "pip install -r requirements.txt"
+install-test = "pip install -r requirements-test.txt"
+
+# -----------------------
+# Development
+dev = "ENV=development python run.py"
+
+# -----------------------
+# Production
+start = "ENV=production python run.py"
+
+# -----------------------
+# Testing
+# Runs all tests with long traceback and maxfail=1
+test = "PYTHONPATH=$(pwd) ENV=test pytest ./tests --maxfail=1 --tb=long"
+
+[tool.pytest.ini_options]
+filterwarnings = [
+  "ignore::DeprecationWarning",
+  "ignore::RuntimeWarning",
+  "ignore::PendingDeprecationWarning",
+  "ignore::ResourceWarning",
+]
+markers = [
+  "admin: Admin Module test",
+]
+norecursedirs = [
+  "app/tests/utils",
+  "app/tests/__pycache__",
+  "app/tests/data",
+]
+python_files = "test_*.py"
+
+[tool.setuptools.packages.find]
+where = ["."]
