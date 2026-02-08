@@ -1,12 +1,13 @@
 # PyMongoORM 🚀
 
 [![PyPI](https://img.shields.io/pypi/v/pymongo?label=PyMongoORM)](https://pypi.org/project/pymongo/)
-[![Python Version](https://img.shields.io/badge/python-3.11+-blue)](https://www.python.org/downloads/)
+[![Python Version](https://img.shields.io/badge/python-3.10+-blue)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/derint/PyMongoORM?style=social)](https://github.com/derint/PyMongoORM/stargazers)
-[![Forks](https://img.shields.io/github/forks/derint/PyMongoORM?style=social)](https://github.com/derint/PyMongoORM/network/members)
+[![Stars](https://img.shields.io/github/stars/Derint/PyMongoORM?style=social)](https://github.com/Derint/PyMongoORM/stargazers)
+[![Forks](https://img.shields.io/github/forks/Derint/PyMongoORM?style=social)](https://github.com/Derint/PyMongoORM/network/members)
+[![PyPI](https://img.shields.io/badge/pypi-Not%20Published-lightgrey)]()
 
-> A lightweight **async Python ORM for MongoDB**, with query chaining, aggregation support, hooks, and plugins. Supports both **sync** and **async** operations. Built with **Motor**, **PyMongo**, **Pydantic**, and **Python 3.11+**, offering a clean and efficient way to interact with MongoDB in Python projects.
+> A lightweight **async Python ORM for MongoDB**, with query chaining, aggregation support, hooks, and plugins. Supports both **sync** and **async** operations. Built with **Motor**, **PyMongo**, **Pydantic**, and **Python 3.10+**, offering a clean and efficient way to interact with MongoDB in Python projects.
 
 ---
 
@@ -27,7 +28,6 @@
 - [🧪 Testing](#-testing)
 - [📁 Project Structure](#-project-structure)
 - [📄 License](#-license)
-- [⭐ Support & Contributing](#-support--contributing)
 
 ---
 
@@ -48,7 +48,7 @@
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/derint/PyMongoORM.git
+git clone https://github.com/Derint/PyMongoORM.git
 cd PyMongoORM
 python -m venv .venv
 source .venv/bin/activate
@@ -210,8 +210,6 @@ This library relies on the following core dependencies:
 - `motor==3.7.1`
 - `pydantic==2.12.5`
 - `pydantic-settings==2.12.0`
-- `python-dateutil==2.9.0.post0`
-- `taskipy==1.14.1`
 
 Supports both **sync** and **async** usage via Motor and PyMongo.
 
@@ -247,8 +245,3 @@ PYTHONPATH=$(pwd) ENV=test pytest ./tests --maxfail=1 --tb=long
 MIT License © Cleo
 
 ---
-
-## ⭐ Support & Contributing
-
-If you like **PyMongoORM**, give it a ⭐ on GitHub!
-Feel free to fork and submit pull requests.
